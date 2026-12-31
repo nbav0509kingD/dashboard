@@ -1,35 +1,35 @@
 {
-  "updated": "Dec 30, 2026 06:19 PM ET",
+  "updated": "Dec 31, 2026 01:56 PM ET",
   "stocks": [
     {
       "symbol": "NCLH",
       "name": "Norwegian Cruise Line",
-      "price": 17.97,
-      "change_pct": 2.04
+      "price": 16.85,
+      "change_pct": -6.23
     },
     {
       "symbol": "LYFT",
       "name": "Lyft",
-      "price": 15.42,
-      "change_pct": -1.47
+      "price": 15.3,
+      "change_pct": -0.78
     },
     {
       "symbol": "CRWV",
       "name": "CoreWeave",
-      "price": 53.82,
-      "change_pct": -4.68
+      "price": 51.2,
+      "change_pct": -4.87
     },
     {
       "symbol": "SPY",
       "name": "S&P 500 (SPY)",
-      "price": 729.61,
-      "change_pct": -0.9
+      "price": 720.56,
+      "change_pct": -1.24
     },
     {
       "symbol": "QQQ",
       "name": "Nasdaq (QQQ)",
-      "price": 669.63,
-      "change_pct": -0.75
+      "price": 659.04,
+      "change_pct": -1.58
     },
     {
       "symbol": "CL=F",
@@ -40,8 +40,8 @@
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "price": 49739.69,
-      "change_pct": 3.55
+      "price": 49082.83,
+      "change_pct": -1.71
     }
   ],
   "homes": {
